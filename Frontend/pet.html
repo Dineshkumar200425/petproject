@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pet Details</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/navbar.css" />
+  </head>
+  <body>
+    <!-- Header / Navbar -->
+    <header>
+      <nav class="navbar">
+        <a href="index.html" class="logo">🐾 Pet Portal</a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="mypets.html">My Pets</a></li>
+          <li><a href="myapplications.html">My Applications</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+      <!-- Pet Details -->
+      <div id="pet-detail" class="pet-card one-pet"></div>
+
+      <!-- Apply Form -->
+      <form id="apply-form" class="one-pet">
+        <div class="cen">
+          <h3>Apply for Adoption</h3>
+          <input type="text" id="applicant" placeholder="Your name" required />
+          <button type="submit" class="btn">Apply</button>
+        </div>
+      </form>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <p>&copy; 2025 Pet Adoption Portal</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/api.js"></script>
+    <script src="js/petDetail.js"></script>
+  </body>
+</html>

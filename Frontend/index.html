@@ -1,13 +1,42 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Vite + React</title>
+    <title>Pet Adoption Portal - Gallery</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
   </head>
   <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
+    <header>
+      <nav class="navbar">
+        <a href="index.html" class="logo">🐾 Pet Portal</a>
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="mypets.html">My Pets</a></li>
+          <li><a href="myapplications.html">My Applications</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <h1>Find Your Perfect Pet 🐶🐱</h1>
+        <p>Explore pets available for adoption in your city.</p>
+      </section>
+
+      <section id="pet-list" class="pet-list"></section>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 Pet Adoption Portal</p>
+    </footer>
+
+    <script src="js/api.js"></script>
+    <script src="js/navbar.js"></script>
+    <script src="js/pets.js"></script>
   </body>
 </html>
